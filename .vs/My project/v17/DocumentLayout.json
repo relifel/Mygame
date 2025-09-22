@@ -1,0 +1,229 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\27823\\UnityProject\\My project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|c:\\users\\27823\\unityproject\\my project\\assets\\script\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\27823\\UnityProject\\My project\\assets\\script\\arrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\arrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\27823\\UnityProject\\My project\\assets\\script\\enemybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\enemybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\27823\\UnityProject\\My project\\assets\\script\\deadui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\deadui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\27823\\UnityProject\\My project\\assets\\script\\startgamecanvas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\startgamecanvas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\27823\\UnityProject\\My project\\assets\\script\\destroyvfx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\destroyvfx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\27823\\UnityProject\\My project\\assets\\script\\enemyattacktrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\enemyattacktrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\27823\\UnityProject\\My project\\assets\\script\\gameobjecthide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\gameobjecthide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\27823\\UnityProject\\My project\\assets\\script\\playerattacktrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\playerattacktrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\27823\\UnityProject\\My project\\assets\\script\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\27823\\UnityProject\\My project\\assets\\script\\weaponpivot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\weaponpivot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\27823\\UnityProject\\My project\\assets\\script\\study.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\study.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|C:\\Users\\27823\\UnityProject\\My project\\assets\\script\\cursorimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32C3BDE6-E125-3128-82C1-25D0441455A3}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\cursorimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Arrow.cs",
+              "DocumentMoniker": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\Arrow.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Arrow.cs",
+              "ToolTip": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\Arrow.cs",
+              "RelativeToolTip": "Assets\\Script\\Arrow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T11:13:21.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DeadUI.cs",
+              "DocumentMoniker": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\DeadUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\DeadUI.cs",
+              "ToolTip": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\DeadUI.cs",
+              "RelativeToolTip": "Assets\\Script\\DeadUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T10:21:58.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StartGameCanvas.cs",
+              "DocumentMoniker": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\StartGameCanvas.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\StartGameCanvas.cs",
+              "ToolTip": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\StartGameCanvas.cs",
+              "RelativeToolTip": "Assets\\Script\\StartGameCanvas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T09:29:50.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DestroyVFX.cs",
+              "DocumentMoniker": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\DestroyVFX.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\DestroyVFX.cs",
+              "ToolTip": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\DestroyVFX.cs",
+              "RelativeToolTip": "Assets\\Script\\DestroyVFX.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T08:08:00.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EnemyAttackTrigger.cs",
+              "DocumentMoniker": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\EnemyAttackTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\EnemyAttackTrigger.cs",
+              "ToolTip": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\EnemyAttackTrigger.cs",
+              "RelativeToolTip": "Assets\\Script\\EnemyAttackTrigger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T10:12:20.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EnemyBase.cs",
+              "DocumentMoniker": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\EnemyBase.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\EnemyBase.cs",
+              "ToolTip": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\EnemyBase.cs",
+              "RelativeToolTip": "Assets\\Script\\EnemyBase.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAIAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T09:27:00.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PlayerAttackTrigger.cs",
+              "DocumentMoniker": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\PlayerAttackTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PlayerAttackTrigger.cs",
+              "ToolTip": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\PlayerAttackTrigger.cs",
+              "RelativeToolTip": "Assets\\Script\\PlayerAttackTrigger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T09:24:22.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CursorImage.cs",
+              "DocumentMoniker": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\CursorImage.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\CursorImage.cs",
+              "ToolTip": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\CursorImage.cs",
+              "RelativeToolTip": "Assets\\Script\\CursorImage.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvxgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T07:07:35.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WeaponPivot.cs",
+              "DocumentMoniker": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\WeaponPivot.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\WeaponPivot.cs",
+              "ToolTip": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\WeaponPivot.cs",
+              "RelativeToolTip": "Assets\\Script\\WeaponPivot.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T06:50:32.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\Test1.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Test1.cs",
+              "ToolTip": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\Test1.cs",
+              "RelativeToolTip": "Assets\\Script\\Test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T06:49:50.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GameObjectHide.cs",
+              "DocumentMoniker": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\GameObjectHide.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\GameObjectHide.cs",
+              "ToolTip": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\GameObjectHide.cs",
+              "RelativeToolTip": "Assets\\Script\\GameObjectHide.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T09:40:59.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Player.cs",
+              "ToolTip": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\Player.cs",
+              "RelativeToolTip": "Assets\\Script\\Player.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAADwv3MAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T07:41:37.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Study.cs",
+              "DocumentMoniker": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\Study.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Study.cs",
+              "ToolTip": "C:\\Users\\27823\\UnityProject\\My project\\Assets\\Script\\Study.cs",
+              "RelativeToolTip": "Assets\\Script\\Study.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T03:07:25.143Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
